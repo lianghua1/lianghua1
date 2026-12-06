@@ -2,7 +2,7 @@
 
 # Hi, I'm Lianghua 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=2f81f7&center=true&width=560&lines=在噪声中寻找信号%20%F0%9F%93%81;加密数据%20%C2%B7%20逆向工程%20%C2%B7%20AI%20Agent%20%E5%AE%89%E5%85%A8;把混乱的流程%E6%95%B4%E7%90%86%E6%88%90%E8%83%BD%E7%9B%B4%E6%8E%A5%E4%BD%BF%E7%94%A8%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%B5%81;Welcome%20to%20my%20profile%20%F0%9F%9A%80" alt="typing animation" />
+<img src="https://raw.githubusercontent.com/lianghua1/lianghua1/main/assets/typing.svg" alt="typing animation" width="560" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,powershell,javascript,typescript,git,github,linux,docker&theme=dark">
@@ -38,8 +38,8 @@
 | 项目 | 说明 |
 | :--- | :--- |
 | **[coinglass-rootdata-](https://github.com/lianghua1/coinglass-rootdata-)** ⭐ 7 | Coinglass 与 RootData 逆向工作流，给人看的实战说明 + 给 AI 吃的结构化任务流 |
-| **[emotion-fetchers](https://github.com/lianghua1/emotion-fetchers)** | 币安广场、OKX Orbit 与 X 的社交情绪抓取，无 Playwright 依赖 · Python |
 | **[walletguard](https://github.com/lianghua1/walletguard)** | 只读自检 AI Agent 链路的中转站与中间人注入风险，不读密钥、不传数据 · PowerShell |
+| **[emotion-fetchers](https://github.com/lianghua1/emotion-fetchers)** | 币安广场、OKX Orbit 与 X 的社交情绪抓取，无 Playwright 依赖 · Python |
 <!-- PROJECTS:END -->
 
 ---
@@ -49,8 +49,8 @@
 <!-- CONTRIBUTIONS:START -->
 | 项目 | 贡献 |
 | :--- | :--- |
-| **[NHagar/substack_api](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 |
 | **[boyang-hu/website-rebuild-skill](https://github.com/boyang-hu/website-rebuild-skill/pull/2)** | 修复 Windows 原生下 ESM 绝对路径导入与 npx spawn |
+| **[NHagar/substack_api](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 |
 <!-- CONTRIBUTIONS:END -->
 
 ---
@@ -58,7 +58,7 @@
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/lianghua1?style=for-the-badge&logo=github&label=followers)](https://github.com/lianghua1?tab=followers)
-[![Repos](https://img.shields.io/github/repos/lianghua1?style=for-the-badge&logo=github&label=repos)](https://github.com/lianghua1?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-24-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
 [![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
 <img src="https://komarev.com/ghpvc/?username=lianghua1&label=profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
