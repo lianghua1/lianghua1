@@ -10,9 +10,15 @@
 [![Web scraping](https://img.shields.io/badge/Web%20scraping-0F766E?style=flat-square)](https://github.com/lianghua1)
 [![AI agents](https://img.shields.io/badge/AI%20agents-6D28D9?style=flat-square)](https://github.com/lianghua1)
 
-[![GitHub stats](https://github-stats-extended.vercel.app/api?username=lianghua1&show_icons=true&hide_border=true&show=prs_merged&include_all_commits=true&title_color=2f81f7&text_color=57606a&icon_color=2da44e&bg_color=ffffff)](https://github.com/stats-organization/github-stats-extended)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=lianghua1&show_icons=true&hide_border=true&show=prs_merged&include_all_commits=true&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&bg_color=0d1117">
+  <img src="https://github-stats-extended.vercel.app/api?username=lianghua1&show_icons=true&hide_border=true&show=prs_merged&include_all_commits=true&title_color=2f81f7&text_color=57606a&icon_color=2da44e&bg_color=ffffff" alt="GitHub stats">
+</picture>
 
-[![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=lianghua1&layout=compact&hide_border=true&title_color=2f81f7&text_color=57606a&bg_color=ffffff)](https://github.com/stats-organization/github-stats-extended)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=lianghua1&layout=compact&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=lianghua1&layout=compact&hide_border=true&title_color=2f81f7&text_color=57606a&bg_color=ffffff" alt="Top languages">
+</picture>
 
 </div>
 
