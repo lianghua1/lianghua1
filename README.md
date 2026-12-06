@@ -24,13 +24,13 @@
 
 ---
 
-## 已合并的贡献
+## 贡献
 
 <!-- CONTRIBUTIONS:START -->
 | 项目 | 贡献 |
 | :--- | :--- |
-| **[NHagar/substack_api](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 |
 | **[boyang-hu/website-rebuild-skill](https://github.com/boyang-hu/website-rebuild-skill/pull/2)** | 修复 Windows 原生下 ESM 绝对路径导入与 npx spawn |
+| **[NHagar/substack_api](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 |
 <!-- CONTRIBUTIONS:END -->
 
 ---
