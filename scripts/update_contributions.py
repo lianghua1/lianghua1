@@ -54,6 +54,12 @@ def fetch_merged_prs(token):
     return items
 
 
+def fetch_public_repo_count(token):
+    url = f"https://api.github.com/users/{USER}"
+    data = api_get(url, token)
+    return data.get("public_repos", 0)
+
+
 def fetch_original_repos(token):
     repos = []
     page = 1
@@ -125,6 +131,15 @@ def main():
         content = f.read()
     updated = replace_block(content, CONTRIB_START, CONTRIB_END, contrib_table)
     updated = replace_block(updated, PROJECT_START, PROJECT_END, project_table)
+
+    # Keep the static repos badge in sync with the real public repo count.
+    count = fetch_public_repo_count(token)
+    updated = re.sub(
+        r"(img\.shields\.io/badge/repos-)\d+(-blue\?style=for-the-badge)",
+        lambda m: f"{m.group(1)}{count}{m.group(2)}",
+        updated,
+        count=1,
+    )
 
     if updated == content:
         print("No changes to README.")
