@@ -14,6 +14,12 @@ START = "<!-- CONTRIBUTIONS:START -->"
 END = "<!-- CONTRIBUTIONS:END -->"
 TIMEOUT = 30
 
+# Curated descriptions override raw PR titles for known entries.
+OVERRIDES = {
+    "https://github.com/NHagar/substack_api/pull/24": "修复 publication search 响应解析，discovery search 改用鉴权",
+    "https://github.com/boyang-hu/website-rebuild-skill/pull/2": "修复 Windows 原生下 ESM 绝对路径导入与 npx spawn",
+}
+
 
 def api_get(url, token):
     req = urllib.request.Request(
@@ -49,7 +55,7 @@ def build_table(items):
     for item in items:
         repo = "/".join(item["repository_url"].rstrip("/").split("/")[-2:])
         url = item["html_url"]
-        desc = short_title(item["title"])
+        desc = OVERRIDES.get(url) or short_title(item["title"])
         rows.append(f"| **[{repo}]({url})** | {desc} |")
     if len(rows) == 2:
         rows.append("| 暂无已合并的 PR | — |")
