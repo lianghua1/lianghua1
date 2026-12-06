@@ -24,6 +24,10 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=lianghua1&hide_border=true" alt="Streak stats">
 </picture>
 
+<sub>2026 贡献热力图 · 每日自动更新</sub>
+
+<img src="https://raw.githubusercontent.com/lianghua1/lianghua1/main/assets/contribution-heatmap.svg" alt="Contribution heatmap" width="786" />
+
 </div>
 
 ---
@@ -57,6 +61,9 @@
 [![Repos](https://img.shields.io/github/repos/lianghua1?style=for-the-badge&logo=github&label=repos)](https://github.com/lianghua1?tab=repositories)
 [![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
-<sub>在噪声中寻找信号 · 项目与贡献由 GitHub Actions 自动更新</sub>
+<img src="https://komarev.com/ghpvc/?username=lianghua1&label=profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
+<img src="https://visitor-badge.laobi.icu/badge?page_id=lianghua1&style=for-the-badge" alt="visitors" />
+
+<sub>在噪声中寻找信号 · 项目、贡献与热力图由 GitHub Actions 自动更新</sub>
 
 </div>
