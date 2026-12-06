@@ -16,11 +16,13 @@
 
 ## 精选项目
 
+<!-- PROJECTS:START -->
 | 项目 | 说明 |
 | :--- | :--- |
 | **[coinglass-rootdata-](https://github.com/lianghua1/coinglass-rootdata-)** ⭐ 7 | Coinglass 与 RootData 逆向工作流，给人看的实战说明 + 给 AI 吃的结构化任务流 |
 | **[walletguard](https://github.com/lianghua1/walletguard)** | 只读自检 AI Agent 链路的中转站与中间人注入风险，不读密钥、不传数据 · PowerShell |
 | **[emotion-fetchers](https://github.com/lianghua1/emotion-fetchers)** | 币安广场、OKX Orbit 与 X 的社交情绪抓取，无 Playwright 依赖 · Python |
+<!-- PROJECTS:END -->
 
 ---
 
