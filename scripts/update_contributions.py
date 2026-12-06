@@ -85,7 +85,7 @@ def build_contrib_table(items):
         repo = "/".join(item["repository_url"].rstrip("/").split("/")[-2:])
         url = item["html_url"]
         desc = OVERRIDES.get(url) or short_title(item["title"])
-        rows.append(f"| **[{repo}]({url})** | {desc} |")
+        rows.append(f"| **[`{repo}`]({url})** | {desc} |")
     if len(rows) == 2:
         rows.append("| 暂无已合并的 PR | — |")
     return "\n".join(rows)
@@ -99,7 +99,7 @@ def build_project_table(repos):
         desc = PROJECT_OVERRIDES.get(name) or (repo.get("description") or "暂无描述").replace("|", "\\|")
         stars = repo.get("stargazers_count", 0)
         star = f" ⭐ {stars}" if stars else ""
-        rows.append(f"| **[{name}]({url})**{star} | {desc} |")
+        rows.append(f"| **[`{name}`]({url})**{star} | {desc} |")
     if len(rows) == 2:
         rows.append("| 暂无原创项目 | — |")
     return "\n".join(rows)
