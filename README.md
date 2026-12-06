@@ -20,8 +20,8 @@
 | 项目 | 说明 |
 | :--- | :--- |
 | **[coinglass-rootdata-](https://github.com/lianghua1/coinglass-rootdata-)** ⭐ 7 | Coinglass 与 RootData 逆向工作流，给人看的实战说明 + 给 AI 吃的结构化任务流 |
-| **[walletguard](https://github.com/lianghua1/walletguard)** | 只读自检 AI Agent 链路的中转站与中间人注入风险，不读密钥、不传数据 · PowerShell |
 | **[emotion-fetchers](https://github.com/lianghua1/emotion-fetchers)** | 币安广场、OKX Orbit 与 X 的社交情绪抓取，无 Playwright 依赖 · Python |
+| **[walletguard](https://github.com/lianghua1/walletguard)** | 只读自检 AI Agent 链路的中转站与中间人注入风险，不读密钥、不传数据 · PowerShell |
 <!-- PROJECTS:END -->
 
 ---
@@ -31,8 +31,8 @@
 <!-- CONTRIBUTIONS:START -->
 | 项目 | 贡献 |
 | :--- | :--- |
-| **[boyang-hu/website-rebuild-skill](https://github.com/boyang-hu/website-rebuild-skill/pull/2)** | 修复 Windows 原生下 ESM 绝对路径导入与 npx spawn |
 | **[NHagar/substack_api](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 |
+| **[boyang-hu/website-rebuild-skill](https://github.com/boyang-hu/website-rebuild-skill/pull/2)** | 修复 Windows 原生下 ESM 绝对路径导入与 npx spawn |
 <!-- CONTRIBUTIONS:END -->
 
 ---
