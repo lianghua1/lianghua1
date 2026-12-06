@@ -1,14 +1,13 @@
 <div align="center">
 
-# Hi, I'm Lianghua
+# Hi, I'm Lianghua 👋
 
-**在噪声中寻找信号**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=2f81f7&center=true&width=560&lines=在噪声中寻找信号%20%F0%9F%93%81;加密数据%20%C2%B7%20逆向工程%20%C2%B7%20AI%20Agent%20%E5%AE%89%E5%85%A8;把混乱的流程%E6%95%B4%E7%90%86%E6%88%90%E8%83%BD%E7%9B%B4%E6%8E%A5%E4%BD%BF%E7%94%A8%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%B5%81;Welcome%20to%20my%20profile%20%F0%9F%9A%80" alt="typing animation" />
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
-[![Reverse engineering](https://img.shields.io/badge/Reverse%20engineering-374151?style=flat-square)](https://github.com/lianghua1)
-[![Web scraping](https://img.shields.io/badge/Web%20scraping-0F766E?style=flat-square)](https://github.com/lianghua1)
-[![AI agents](https://img.shields.io/badge/AI%20agents-6D28D9?style=flat-square)](https://github.com/lianghua1)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,powershell,javascript,typescript,git,github,linux,docker&theme=dark">
+  <img src="https://skillicons.dev/icons?i=python,powershell,javascript,typescript,git,github,linux,docker" alt="skills">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=lianghua1&show_icons=true&hide_border=true&show=prs_merged&include_all_commits=true&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950&bg_color=0d1117">
@@ -18,6 +17,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=lianghua1&layout=compact&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=lianghua1&layout=compact&hide_border=true&title_color=2f81f7&text_color=57606a&bg_color=ffffff" alt="Top languages">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=lianghua1&theme=dark&hide_border=true">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lianghua1&hide_border=true" alt="Streak stats">
 </picture>
 
 </div>
@@ -49,10 +53,10 @@
 
 <div align="center">
 
-| 公开仓库 | 关注者 | 获星 |
-| :---: | :---: | :---: |
-| **23** | **3** | **7** |
+[![Followers](https://img.shields.io/github/followers/lianghua1?style=for-the-badge&logo=github&label=followers)](https://github.com/lianghua1?tab=followers)
+[![Repos](https://img.shields.io/github/repos/lianghua1?style=for-the-badge&logo=github&label=repos)](https://github.com/lianghua1?tab=repositories)
+[![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
-<sub>统计截至 2026-12 · 由 lianghua1 手工维护</sub>
+<sub>在噪声中寻找信号 · 项目与贡献由 GitHub Actions 自动更新</sub>
 
 </div>
