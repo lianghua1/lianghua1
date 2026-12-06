@@ -10,6 +10,10 @@
 [![Web scraping](https://img.shields.io/badge/Web%20scraping-0F766E?style=flat-square)](https://github.com/lianghua1)
 [![AI agents](https://img.shields.io/badge/AI%20agents-6D28D9?style=flat-square)](https://github.com/lianghua1)
 
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=lianghua1&show_icons=true&hide_border=true&show=prs_merged&include_all_commits=true&title_color=2f81f7&text_color=57606a&icon_color=2da44e&bg_color=ffffff)](https://github.com/stats-organization/github-stats-extended)
+
+[![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=lianghua1&layout=compact&hide_border=true&title_color=2f81f7&text_color=57606a&bg_color=ffffff)](https://github.com/stats-organization/github-stats-extended)
+
 </div>
 
 ---
@@ -20,8 +24,8 @@
 | 项目 | 说明 |
 | :--- | :--- |
 | **[coinglass-rootdata-](https://github.com/lianghua1/coinglass-rootdata-)** ⭐ 7 | Coinglass 与 RootData 逆向工作流，给人看的实战说明 + 给 AI 吃的结构化任务流 |
-| **[emotion-fetchers](https://github.com/lianghua1/emotion-fetchers)** | 币安广场、OKX Orbit 与 X 的社交情绪抓取，无 Playwright 依赖 · Python |
 | **[walletguard](https://github.com/lianghua1/walletguard)** | 只读自检 AI Agent 链路的中转站与中间人注入风险，不读密钥、不传数据 · PowerShell |
+| **[emotion-fetchers](https://github.com/lianghua1/emotion-fetchers)** | 币安广场、OKX Orbit 与 X 的社交情绪抓取，无 Playwright 依赖 · Python |
 <!-- PROJECTS:END -->
 
 ---
@@ -31,8 +35,8 @@
 <!-- CONTRIBUTIONS:START -->
 | 项目 | 贡献 |
 | :--- | :--- |
-| **[NHagar/substack_api](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 |
 | **[boyang-hu/website-rebuild-skill](https://github.com/boyang-hu/website-rebuild-skill/pull/2)** | 修复 Windows 原生下 ESM 绝对路径导入与 npx spawn |
+| **[NHagar/substack_api](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 |
 <!-- CONTRIBUTIONS:END -->
 
 ---
