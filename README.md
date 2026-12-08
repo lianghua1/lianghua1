@@ -49,6 +49,7 @@
 <!-- CONTRIBUTIONS:START -->
 | 项目 | 贡献 |
 | :--- | :--- |
+| **[`GSX-Eis/alphakiln`](https://github.com/GSX-Eis/alphakiln/pull/8)** | Fix Windows runtime blockers in the offline demo workflow |
 | **[`NHagar/substack_api`](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 |
 | **[`boyang-hu/website-rebuild-skill`](https://github.com/boyang-hu/website-rebuild-skill/pull/2)** | 修复 Windows 原生下 ESM 绝对路径导入与 npx spawn |
 <!-- CONTRIBUTIONS:END -->
@@ -58,7 +59,7 @@
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/lianghua1?style=for-the-badge&logo=github&label=followers)](https://github.com/lianghua1?tab=followers)
-[![Repos](https://img.shields.io/badge/repos-24-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-26-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
 [![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
 <img src="https://komarev.com/ghpvc/?username=lianghua1&label=profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
