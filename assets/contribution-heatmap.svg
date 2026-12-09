@@ -261,7 +261,7 @@
 <rect x="510" y="82" width="11" height="11" rx="2" fill="#161b22"><title>2026-08-28</title></rect>
 <rect x="510" y="96" width="11" height="11" rx="2" fill="#161b22"><title>2026-08-29</title></rect>
 <rect x="524" y="110" width="11" height="11" rx="2" fill="#161b22"><title>2026-08-30</title></rect>
-<rect x="524" y="26" width="11" height="11" rx="2" fill="#39d353"><title>2026-08-31</title></rect>
+<rect x="524" y="26" width="11" height="11" rx="2" fill="#26a641"><title>2026-08-31</title></rect>
 <rect x="524" y="40" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-01</title></rect>
 <rect x="524" y="54" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-02</title></rect>
 <rect x="524" y="68" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-03</title></rect>
@@ -277,7 +277,7 @@
 <rect x="552" y="110" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-13</title></rect>
 <rect x="552" y="26" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-14</title></rect>
 <rect x="552" y="40" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-15</title></rect>
-<rect x="552" y="54" width="11" height="11" rx="2" fill="#26a641"><title>2026-09-16</title></rect>
+<rect x="552" y="54" width="11" height="11" rx="2" fill="#006d32"><title>2026-09-16</title></rect>
 <rect x="552" y="68" width="11" height="11" rx="2" fill="#0e4429"><title>2026-09-17</title></rect>
 <rect x="552" y="82" width="11" height="11" rx="2" fill="#0e4429"><title>2026-09-18</title></rect>
 <rect x="552" y="96" width="11" height="11" rx="2" fill="#161b22"><title>2026-09-19</title></rect>
@@ -359,9 +359,9 @@
 <rect x="706" y="82" width="11" height="11" rx="2" fill="#006d32"><title>2026-12-04</title></rect>
 <rect x="706" y="96" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-05</title></rect>
 <rect x="720" y="110" width="11" height="11" rx="2" fill="#39d353"><title>2026-12-06</title></rect>
-<rect x="720" y="26" width="11" height="11" rx="2" fill="#39d353"><title>2026-12-07</title></rect>
-<rect x="720" y="40" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-08</title></rect>
-<rect x="720" y="54" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-09</title></rect>
+<rect x="720" y="26" width="11" height="11" rx="2" fill="#26a641"><title>2026-12-07</title></rect>
+<rect x="720" y="40" width="11" height="11" rx="2" fill="#0e4429"><title>2026-12-08</title></rect>
+<rect x="720" y="54" width="11" height="11" rx="2" fill="#39d353"><title>2026-12-09</title></rect>
 <rect x="720" y="68" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-10</title></rect>
 <rect x="720" y="82" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-11</title></rect>
 <rect x="720" y="96" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-12</title></rect>

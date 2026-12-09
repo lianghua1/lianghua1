@@ -38,6 +38,7 @@
 | 项目 | 说明 |
 | :--- | :--- |
 | **[`coinglass-rootdata-`](https://github.com/lianghua1/coinglass-rootdata-)** ⭐ 7 | Coinglass 与 RootData 逆向工作流，给人看的实战说明 + 给 AI 吃的结构化任务流 |
+| **[`ai-relay-detection-station`](https://github.com/lianghua1/ai-relay-detection-station)** ⭐ 1 | AI API 中转站检测工作台：整合 13 个开源检测项目（OpenAI / Claude / Anthropic 中转站），统一启动菜单、统一报告中心、网页发起检测。检测模型掺假、同族降级、上下文截断、SSE 篡改、usage 虚报与计费造假；本地优先，Key 不出本机，报告可对比、可归档。 |
 | **[`emotion-fetchers`](https://github.com/lianghua1/emotion-fetchers)** | 币安广场、OKX Orbit 与 X 的社交情绪抓取，无 Playwright 依赖 · Python |
 | **[`walletguard`](https://github.com/lianghua1/walletguard)** | 只读自检 AI Agent 链路的中转站与中间人注入风险，不读密钥、不传数据 · PowerShell |
 <!-- PROJECTS:END -->
@@ -59,7 +60,7 @@
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/lianghua1?style=for-the-badge&logo=github&label=followers)](https://github.com/lianghua1?tab=followers)
-[![Repos](https://img.shields.io/badge/repos-26-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-27-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
 [![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
 <img src="https://komarev.com/ghpvc/?username=lianghua1&label=profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
