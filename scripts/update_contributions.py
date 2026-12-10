@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the merged-PR and original-project tables, inject them into README.md."""
+"""Generate the PR (all states) and original-project tables, inject them into README.md."""
 
 import json
 import os
@@ -44,13 +44,13 @@ def api_get(url, token):
         return json.load(resp)
 
 
-def fetch_merged_prs(token):
-    query = urllib.parse.quote(f"author:{USER} type:pr is:merged")
-    url = f"https://api.github.com/search/issues?q={query}&per_page=100"
+def fetch_prs(token):
+    query = urllib.parse.quote(f"author:{USER} type:pr")
+    url = f"https://api.github.com/search/issues?q={query}&per_page=100&sort=created&order=desc"
     data = api_get(url, token)
     items = data.get("items", [])
     if data.get("total_count", 0) > 100:
-        print("WARNING: more than 100 merged PRs, only first 100 shown", file=sys.stderr)
+        print("WARNING: more than 100 PRs, only first 100 shown", file=sys.stderr)
     return items
 
 
@@ -79,15 +79,23 @@ def short_title(title):
     return re.sub(r"^(fix|feat|docs|chore|refactor|perf|test)(\([^)]*\))?:\s*", "", title, flags=re.I)
 
 
+def pr_status(item):
+    if (item.get("pull_request") or {}).get("merged_at"):
+        return "✅ 已合并"
+    if item.get("state") == "open":
+        return "🟡 进行中"
+    return "❌ 已关闭"
+
+
 def build_contrib_table(items):
-    rows = ["| 项目 | 贡献 |", "| :--- | :--- |"]
+    rows = ["| 项目 | 贡献 | 状态 |", "| :--- | :--- | :--- |"]
     for item in items:
         repo = "/".join(item["repository_url"].rstrip("/").split("/")[-2:])
         url = item["html_url"]
         desc = OVERRIDES.get(url) or short_title(item["title"])
-        rows.append(f"| **[`{repo}`]({url})** | {desc} |")
+        rows.append(f"| **[`{repo}`]({url})** | {desc} | {pr_status(item)} |")
     if len(rows) == 2:
-        rows.append("| 暂无已合并的 PR | — |")
+        rows.append("| 暂无 PR | — | — |")
     return "\n".join(rows)
 
 
@@ -117,11 +125,8 @@ def main():
     if not token:
         raise RuntimeError("GITHUB_TOKEN environment variable is required")
 
-    prs = fetch_merged_prs(token)
-    prs.sort(
-        key=lambda x: (x.get("pull_request") or {}).get("merged_at") or x.get("updated_at", ""),
-        reverse=True,
-    )
+    prs = fetch_prs(token)
+    prs.sort(key=lambda x: x.get("created_at", ""), reverse=True)
     contrib_table = build_contrib_table(prs)
 
     repos = fetch_original_repos(token)
@@ -146,7 +151,7 @@ def main():
         return
     with open(README, "w", encoding="utf-8", newline="\n") as f:
         f.write(updated)
-    print(f"README updated: {len(prs)} merged PRs, {len(repos)} original repos.")
+    print(f"README updated: {len(prs)} PRs, {len(repos)} original repos.")
 
 
 if __name__ == "__main__":
