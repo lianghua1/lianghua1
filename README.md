@@ -50,6 +50,9 @@
 <!-- CONTRIBUTIONS:START -->
 | 项目 | 贡献 |
 | :--- | :--- |
+| **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/170)** | don't fail when a proxy reports the backend server version |
+| **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/171)** | keep configured minecraft_version when creating an agent |
+| **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/172)** | avoid crash in cleanKill when bot is disconnected |
 | **[`GSX-Eis/alphakiln`](https://github.com/GSX-Eis/alphakiln/pull/8)** | Fix Windows runtime blockers in the offline demo workflow |
 | **[`NHagar/substack_api`](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 |
 | **[`boyang-hu/website-rebuild-skill`](https://github.com/boyang-hu/website-rebuild-skill/pull/2)** | 修复 Windows 原生下 ESM 绝对路径导入与 npx spawn |
