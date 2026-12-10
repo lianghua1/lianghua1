@@ -56,14 +56,9 @@
 | **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/172)** | avoid crash in cleanKill when bot is disconnected | ✅ 已合并 |
 | **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/171)** | keep configured minecraft_version when creating an agent | ✅ 已合并 |
 | **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/170)** | don't fail when a proxy reports the backend server version | ✅ 已合并 |
-| **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/166)** | don't append stop sequence to turns for custom OpenAI-compatible endpoints | ❌ 已关闭 |
-| **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/165)** | pin patch-package targets so npm install succeeds on a clean clone | ❌ 已关闭 |
 | **[`thuhollow2/yuketang`](https://github.com/thuhollow2/yuketang/pull/10)** | Windows 部署问题修复与缺答案告警（不再提交默认选项） | 🟡 进行中 |
 | **[`qianyubtc/BinancePayTool`](https://github.com/qianyubtc/BinancePayTool/pull/1)** | 币安流水拉取健壮性：-1021 自动校时 + 满页二分切窗 | 🟡 进行中 |
-| **[`Karlheinzniebuhr/LiquidityMapperFast`](https://github.com/Karlheinzniebuhr/LiquidityMapperFast/pull/2)** | Venue marks: the exchange's own logo where one ships, the drawn monogram standing in until it loads | ❌ 已关闭 |
 | **[`boyang-hu/website-rebuild-skill`](https://github.com/boyang-hu/website-rebuild-skill/pull/2)** | 修复 Windows 原生下 ESM 绝对路径导入与 npx spawn | ✅ 已合并 |
-| **[`Tencent/BrowserSkill`](https://github.com/Tencent/BrowserSkill/pull/294)** | troubleshooting note for 'connected but actions time out' | ❌ 已关闭 |
-| **[`Tencent/BrowserSkill`](https://github.com/Tencent/BrowserSkill/pull/276)** | call out the dormant extension service worker after a late install | ❌ 已关闭 |
 | **[`NHagar/substack_api`](https://github.com/NHagar/substack_api/pull/24)** | 修复 publication search 响应解析，discovery search 改用鉴权 | ✅ 已合并 |
 | **[`microsoft/RD-Agent`](https://github.com/microsoft/RD-Agent/pull/1442)** | isolate holdout evaluation from iterative research feedback | 🟡 进行中 |
 <!-- CONTRIBUTIONS:END -->

@@ -126,6 +126,8 @@ def main():
         raise RuntimeError("GITHUB_TOKEN environment variable is required")
 
     prs = fetch_prs(token)
+    # 只展示进行中和已合并的 PR，已关闭未合并的不展示。
+    prs = [p for p in prs if (p.get("pull_request") or {}).get("merged_at") or p.get("state") == "open"]
     prs.sort(key=lambda x: x.get("created_at", ""), reverse=True)
     contrib_table = build_contrib_table(prs)
 
