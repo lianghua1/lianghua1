@@ -39,6 +39,7 @@
 | :--- | :--- |
 | **[`coinglass-rootdata-`](https://github.com/lianghua1/coinglass-rootdata-)** ⭐ 7 | Coinglass 与 RootData 逆向工作流，给人看的实战说明 + 给 AI 吃的结构化任务流 |
 | **[`ai-relay-detection-station`](https://github.com/lianghua1/ai-relay-detection-station)** ⭐ 1 | AI API 中转站检测工作台：整合 13 个开源检测项目（OpenAI / Claude / Anthropic 中转站），统一启动菜单、统一报告中心、网页发起检测。检测模型掺假、同族降级、上下文截断、SSE 篡改、usage 虚报与计费造假；本地优先，Key 不出本机，报告可对比、可归档。 |
+| **[`dataroom-3.0-bigscreen-fixes`](https://github.com/lianghua1/dataroom-3.0-bigscreen-fixes)** | DataRoom 3.0 (amd64 旧镜像) 大屏预览白屏、图表重叠、预览快照丢失修复补丁 |
 | **[`emotion-fetchers`](https://github.com/lianghua1/emotion-fetchers)** | 币安广场、OKX Orbit 与 X 的社交情绪抓取，无 Playwright 依赖 · Python |
 | **[`walletguard`](https://github.com/lianghua1/walletguard)** | 只读自检 AI Agent 链路的中转站与中间人注入风险，不读密钥、不传数据 · PowerShell |
 <!-- PROJECTS:END -->
@@ -50,8 +51,10 @@
 <!-- CONTRIBUTIONS:START -->
 | 项目 | 贡献 | 状态 |
 | :--- | :--- | :--- |
+| **[`lianghua1/dataroom-3.0-bigscreen-fixes`](https://github.com/lianghua1/dataroom-3.0-bigscreen-fixes/pull/1)** | DataRoom 3.0 大屏预览白屏与图表重叠修复补丁 | 🟡 进行中 |
+| **[`gcpaas/DataRoom`](https://github.com/gcpaas/DataRoom/pull/30)** | 支持多平台 Docker 镜像构建（amd64 + arm64） | 🟡 进行中 |
 | **[`AsyncFuncAI/deepwiki-open`](https://github.com/AsyncFuncAI/deepwiki-open/pull/650)** | use the configured default provider when a request omits one | 🟡 进行中 |
-| **[`Egonex-AI/Understand-Anything`](https://github.com/Egonex-AI/Understand-Anything/pull/836)** | allow tree-sitter-kotlin build scripts under pnpm 10 | 🟡 进行中 |
+| **[`KnowifyLab/Understand-Anything`](https://github.com/KnowifyLab/Understand-Anything/pull/836)** | allow tree-sitter-kotlin build scripts under pnpm 10 | 🟡 进行中 |
 | **[`GSX-Eis/alphakiln`](https://github.com/GSX-Eis/alphakiln/pull/8)** | Fix Windows runtime blockers in the offline demo workflow | ✅ 已合并 |
 | **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/172)** | avoid crash in cleanKill when bot is disconnected | ✅ 已合并 |
 | **[`mindcraft-ce/mindcraft-ce`](https://github.com/mindcraft-ce/mindcraft-ce/pull/171)** | keep configured minecraft_version when creating an agent | ✅ 已合并 |
@@ -68,7 +71,7 @@
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/lianghua1?style=for-the-badge&logo=github&label=followers)](https://github.com/lianghua1?tab=followers)
-[![Repos](https://img.shields.io/badge/repos-27-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-29-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
 [![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
 <img src="https://komarev.com/ghpvc/?username=lianghua1&label=profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
