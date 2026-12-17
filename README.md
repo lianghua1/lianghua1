@@ -71,7 +71,7 @@
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/lianghua1?style=for-the-badge&logo=github&label=followers)](https://github.com/lianghua1?tab=followers)
-[![Repos](https://img.shields.io/badge/repos-29-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-33-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
 [![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
 <img src="https://komarev.com/ghpvc/?username=lianghua1&label=profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
