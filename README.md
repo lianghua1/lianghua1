@@ -52,6 +52,7 @@
 <!-- CONTRIBUTIONS:START -->
 | 项目 | 贡献 | 状态 |
 | :--- | :--- | :--- |
+| **[`lingmulongtai/DimToOff-windows`](https://github.com/lingmulongtai/DimToOff-windows/pull/3)** | Add Simplified Chinese localization following the Windows display language | 🟡 进行中 |
 | **[`lianghua1/dataroom-3.0-bigscreen-fixes`](https://github.com/lianghua1/dataroom-3.0-bigscreen-fixes/pull/1)** | DataRoom 3.0 大屏预览白屏与图表重叠修复补丁 | 🟡 进行中 |
 | **[`gcpaas/DataRoom`](https://github.com/gcpaas/DataRoom/pull/30)** | 支持多平台 Docker 镜像构建（amd64 + arm64） | 🟡 进行中 |
 | **[`AsyncFuncAI/deepwiki-open`](https://github.com/AsyncFuncAI/deepwiki-open/pull/650)** | use the configured default provider when a request omits one | 🟡 进行中 |
@@ -72,7 +73,7 @@
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/lianghua1?style=for-the-badge&logo=github&label=followers)](https://github.com/lianghua1?tab=followers)
-[![Repos](https://img.shields.io/badge/repos-35-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-36-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
 [![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
 <img src="https://komarev.com/ghpvc/?username=lianghua1&label=profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
