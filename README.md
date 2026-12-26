@@ -42,6 +42,7 @@
 | **[`dataroom-3.0-bigscreen-fixes`](https://github.com/lianghua1/dataroom-3.0-bigscreen-fixes)** | DataRoom 3.0 (amd64 旧镜像) 大屏预览白屏、图表重叠、预览快照丢失修复补丁 |
 | **[`emotion-fetchers`](https://github.com/lianghua1/emotion-fetchers)** | 币安广场、OKX Orbit 与 X 的社交情绪抓取，无 Playwright 依赖 · Python |
 | **[`goant-crypto-repro`](https://github.com/lianghua1/goant-crypto-repro)** | 暂无描述 |
+| **[`magpie-detection-station`](https://github.com/lianghua1/magpie-detection-station)** | 检测站 Detection Station — AI 中转站检测 & 模型真伪检测 plugin for Magpie: check DeepSeek, GPT, Claude, Grok, Gemini and other LLMs behind API relays (New API / One API) with 17 fingerprint, protocol, billing & capability tests. Workbench page + 8 MCP tools. |
 | **[`walletguard`](https://github.com/lianghua1/walletguard)** | 只读自检 AI Agent 链路的中转站与中间人注入风险，不读密钥、不传数据 · PowerShell |
 <!-- PROJECTS:END -->
 
@@ -73,7 +74,7 @@
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/lianghua1?style=for-the-badge&logo=github&label=followers)](https://github.com/lianghua1?tab=followers)
-[![Repos](https://img.shields.io/badge/repos-36-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-37-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
 [![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
 <img src="https://komarev.com/ghpvc/?username=lianghua1&label=profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
