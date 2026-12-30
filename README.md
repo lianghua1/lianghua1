@@ -53,6 +53,8 @@
 <!-- CONTRIBUTIONS:START -->
 | 项目 | 贡献 | 状态 |
 | :--- | :--- | :--- |
+| **[`fltman/idea-generator-2`](https://github.com/fltman/idea-generator-2/pull/13)** | Fix test failures on Windows: escape paths in RegExp, skip POSIX fake-CLI tests | 🟡 进行中 |
+| **[`CL-ML/open-collider`](https://github.com/CL-ML/open-collider/pull/7)** | Fix API mode with gateway model names: sanitize response filenames and parse x/5 score rows | 🟡 进行中 |
 | **[`stablyai/orca`](https://github.com/stablyai/orca/pull/95684)** | redact spaced project folders in server diagnostics | 🟡 进行中 |
 | **[`CL-ML/open-collider`](https://github.com/CL-ML/open-collider/pull/6)** | Fix Anthropic SDK compatibility: drop removed temperature arg and skip thinking blocks | 🟡 进行中 |
 | **[`lamm-mit/GraphReasoning`](https://github.com/lamm-mit/GraphReasoning/pull/9)** | Make guidance.models.Chat import optional for guidance >= 0.2 | 🟡 进行中 |
@@ -83,7 +85,7 @@
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/lianghua1?style=for-the-badge&logo=github&label=followers)](https://github.com/lianghua1?tab=followers)
-[![Repos](https://img.shields.io/badge/repos-43-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
+[![Repos](https://img.shields.io/badge/repos-44-blue?style=for-the-badge&logo=github)](https://github.com/lianghua1?tab=repositories)
 [![Stars](https://img.shields.io/github/stars/lianghua1?style=for-the-badge&logo=github&label=stars)](https://github.com/lianghua1?tab=repositories)
 
 <img src="https://komarev.com/ghpvc/?username=lianghua1&label=profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
