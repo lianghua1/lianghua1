@@ -55,7 +55,7 @@
 | :--- | :--- | :--- |
 | **[`fltman/idea-generator-2`](https://github.com/fltman/idea-generator-2/pull/13)** | Fix test failures on Windows: escape paths in RegExp, skip POSIX fake-CLI tests | 🟡 进行中 |
 | **[`CL-ML/open-collider`](https://github.com/CL-ML/open-collider/pull/7)** | Fix API mode with gateway model names: sanitize response filenames and parse x/5 score rows | 🟡 进行中 |
-| **[`stablyai/orca`](https://github.com/stablyai/orca/pull/95684)** | redact spaced project folders in server diagnostics | 🟡 进行中 |
+| **[`stablyai/orca`](https://github.com/stablyai/orca/pull/95684)** | redact spaced project folders in server diagnostics | ✅ 已合并 |
 | **[`CL-ML/open-collider`](https://github.com/CL-ML/open-collider/pull/6)** | Fix Anthropic SDK compatibility: drop removed temperature arg and skip thinking blocks | 🟡 进行中 |
 | **[`lamm-mit/GraphReasoning`](https://github.com/lamm-mit/GraphReasoning/pull/9)** | Make guidance.models.Chat import optional for guidance >= 0.2 | 🟡 进行中 |
 | **[`lamm-mit/SciAgentsDiscovery`](https://github.com/lamm-mit/SciAgentsDiscovery/pull/20)** | Make WeasyPrint import optional so the package imports on Windows | 🟡 进行中 |
