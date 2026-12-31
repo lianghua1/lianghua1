@@ -62,7 +62,6 @@
 | **[`jataware/open-coscientist`](https://github.com/jataware/open-coscientist/pull/18)** | Pin langchain-mcp-adapters<0.3 and mcp<2 so a fresh install imports | 🟡 进行中 |
 | **[`pkargupta/idea_catalyst`](https://github.com/pkargupta/idea_catalyst/pull/1)** | Add OpenAI-compatible API mode and fix batch_llm_inference loop | 🟡 进行中 |
 | **[`CL-ML/open-collider`](https://github.com/CL-ML/open-collider/pull/5)** | Pass UTF-8 encoding to read_text() calls (fixes Windows UnicodeDecodeError) | 🟡 进行中 |
-| **[`stablyai/orca`](https://github.com/stablyai/orca/pull/92231)** | tolerate transient missed pongs before suspending a panel | 🟡 进行中 |
 | **[`stablyai/orca`](https://github.com/stablyai/orca/pull/91918)** | re-arm panel watchdog deadline when it fires late | ✅ 已合并 |
 | **[`lingmulongtai/DimToOff-windows`](https://github.com/lingmulongtai/DimToOff-windows/pull/3)** | Add Simplified Chinese localization following the Windows display language | 🟡 进行中 |
 | **[`lianghua1/dataroom-3.0-bigscreen-fixes`](https://github.com/lianghua1/dataroom-3.0-bigscreen-fixes/pull/1)** | DataRoom 3.0 大屏预览白屏与图表重叠修复补丁 | 🟡 进行中 |
